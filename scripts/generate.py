@@ -24,6 +24,11 @@ EXAMPLES = {
         "Python 3.10+ with bitarray.",
         "python -m pip install bitarray\npython bloom_filter.py",
     ),
+    "llm-tokenizer": (
+        "A word-level tokenizer, the merging step of byte pair encoding, and GPT-2's tokenizer through tiktoken.",
+        "Python 3.10+ with tiktoken.",
+        "python -m pip install tiktoken\npython tokenizer.py",
+    ),
     "lru-lfu-cache": (
         "LRU and LFU caches using hash tables, linked lists, and a heap.",
         "Python 3.10+; no third-party dependencies.",
