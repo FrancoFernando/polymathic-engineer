@@ -2,17 +2,18 @@
 
 # llm-tokenizer
 
-A word-level tokenizer, the merging step of byte pair encoding, and GPT-2's tokenizer through tiktoken.
+A word-level tokenizer, the merging step of byte pair encoding, GPT-2's tokenizer through tiktoken, and token and positional embeddings with NumPy and PyTorch.
 
 [The Polymathic Engineer](https://newsletter.francofernando.com) | [Subscribe](https://newsletter.francofernando.com/subscribe)
 
 ## Run
 
-Python 3.10+ with tiktoken.
+Python 3.10+ with tiktoken, NumPy, and PyTorch.
 
 From this folder:
 
 ```sh
-python -m pip install tiktoken
+python -m pip install tiktoken numpy torch
 python tokenizer.py
+python embeddings.py
 ```
